@@ -62,18 +62,6 @@ root@w4sif404:~# ./init_system.sh
 
 ---
 
-### `0x04 // ACHIEVEMENTS`
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=w4sif404&theme=matrix&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=w4sif404&layout=compact&hide_border=true&theme=chartreuse-dark&bg_color=0d0d0d&title_color=ff0000&text_color=ffffff" />
-</p>
-
----
-
 ### `0x05 // CERTIFICATIONS`
 
 <p align="center">
