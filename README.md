@@ -62,19 +62,14 @@ root@w4sif404:~# ./init_system.sh
 
 ---
 
-### `0x04 // GITHUB_ANALYTICS`
+### `0x04 // ACHIEVEMENTS`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=w4sif404&show_icons=true&hide_border=true&theme=chartreuse-dark&bg_color=0d0d0d&title_color=ff0000&icon_color=ff0000&text_color=ffffff&ring_color=ff0000" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=w4sif404&hide_border=true&background=0d0d0d&ring=ff0000&fire=ff0000&currStreakLabel=ff0000&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=cccccc" />
+  <img src="https://github-profile-trophy.vercel.app/?username=w4sif404&theme=matrix&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=w4sif404&layout=compact&hide_border=true&theme=chartreuse-dark&bg_color=0d0d0d&title_color=ff0000&text_color=ffffff" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=w4sif404&bg_color=0d0d0d&color=ff0000&line=ff0000&point=ffffff&area=true&hide_border=true" />
 </p>
 
 ---
