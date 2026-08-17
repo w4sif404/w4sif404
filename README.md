@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=FF0000&center=true&vCenter=true&width=600&lines=0x_Hij4ck3r+%2F%2F+WASIF+ALI;Red+Teaming+%7C+OSINT+%7C+Web+Security;Cybersecurity+Student;Always+Learning+%F0%9F%94%A5" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=FF0000&center=true&vCenter=true&width=800&height=60&lines=0x_Hij4ck3r+%2F%2F+WASIF+ALI;Red+Teaming+%7C+OSINT+%7C+Web+Security;Cybersecurity+Student;Always+Learning+%F0%9F%94%A5" alt="Typing SVG" />
 
 </div>
 
@@ -74,7 +74,29 @@ root@w4sif404:~# ./init_system.sh
 
 ---
 
-### `0x05 // TERMINAL_ZONE`
+### `0x05 // CERTIFICATIONS`
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CEH-Certified%20Ethical%20Hacker-FF0000?style=for-the-badge&logo=hackthebox&logoColor=white" />
+  <img src="https://img.shields.io/badge/CCEP-000000?style=for-the-badge&logo=security&logoColor=FF0000" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Cyber%20Threat%20Intelligence%20101-arcX-FF0000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PKCERT-Pakistan-000000?style=for-the-badge&logoColor=FF0000" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/INFOSEC-Mobile%20Web%20App%20Pentesting-FF0000?style=for-the-badge" />
+</p>
+
+- 🛡️ **Certified Ethical Hacker (CEH)**
+- 📜 **CCEP**
+- 🎓 **Cyber Threat Intelligence 101** — arcX
+- 🇵🇰 **PKCERT** — PKCERT Pakistan
+- 📱 **INFOSEC** — Mobile Web Application Penetration Testing
+
+---
+
+### `0x06 // TERMINAL_ZONE`
 
 ```bash
 root@w4sif404:~# whoami
@@ -89,7 +111,7 @@ Learning offensive security. Building recon & OSINT tooling.
 
 ---
 
-### `0x06 // CONNECT`
+### `0x07 // CONNECT`
 
 <p align="center">
   <a href="https://instagram.com/wasif_khan15">
