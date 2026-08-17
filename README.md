@@ -1,50 +1,38 @@
 <div align="center">
 
-# ⚡ WASIF ALI ⚡
+# ☠️ `0x_Hij4ck3r` // WASIF ALI ☠️
 
-### Chief Security Officer @ STARTIX • Red Teaming • OSINT • Web Security
+### `Chief Security Officer @ STARTIX` • `Red Teaming` • `OSINT` • `Web Security`
 
-<a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF3333&center=true&vcenter=true&width=500&lines=Offensive+Security;Web+App+Pentesting;Red+Teaming;OSINT+%26+Reconnaissance;Python+Tool+Dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF3333&center=true&vcenter=true&width=500&lines=Offensive+Security;Web+App+Pentesting;Red+Teaming;OSINT+%26+Reconnaissance;Python+Tool+Dev" alt="Typing SVG" />
+<a href="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF66&center=true&vcenter=true&width=500&lines=SYSTEM_ACCESS_GRANTED;OFFENSIVE_SECURITY_ENG;WEB_APP_PENETESTING;RED_TEAMING_OPS;OSINT_%26_RECON;CUSTOM_EXPLOIT_DEV](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF66&center=true&vcenter=true&width=500&lines=SYSTEM_ACCESS_GRANTED;OFFENSIVE_SECURITY_ENG;WEB_APP_PENETESTING;RED_TEAMING_OPS;OSINT_%26_RECON;CUSTOM_EXPLOIT_DEV)">
+  <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF66&center=true&vcenter=true&width=500&lines=SYSTEM_ACCESS_GRANTED;OFFENSIVE_SECURITY_ENG;WEB_APP_PENETESTING;RED_TEAMING_OPS;OSINT_%26_RECON;CUSTOM_EXPLOIT_DEV](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF66&center=true&vcenter=true&width=500&lines=SYSTEM_ACCESS_GRANTED;OFFENSIVE_SECURITY_ENG;WEB_APP_PENETESTING;RED_TEAMING_OPS;OSINT_%26_RECON;CUSTOM_EXPLOIT_DEV)" alt="Typing SVG" />
 </a>
+
+<p align="center">
+  <img src="[https://img.shields.io/badge/SECURITY-RED_TEAM-FF0000?style=for-the-badge&logo=kali-linux&logoColor=white](https://img.shields.io/badge/SECURITY-RED_TEAM-FF0000?style=for-the-badge&logo=kali-linux&logoColor=white)" />
+  <img src="[https://img.shields.io/badge/CLEARANCE-TOP_SECRET-00FF00?style=for-the-badge](https://img.shields.io/badge/CLEARANCE-TOP_SECRET-00FF00?style=for-the-badge)" />
+</p>
 
 </div>
 
-```text
-root@w4sif404:~# boot
-Loading security modules...
-OSINT framework ready...
-Linux initialized...
-Offensive security tools online...
-🥷 About Me
-👨‍💻 CSO @ STARTIX driving offensive security & adversary simulation
+---
 
-🎯 Focused on Web App Security, Red Teaming, & OSINT Intelligence
+```bash
+root@w4sif404:~# ./init_system.sh
+[+] Initializing kernel... OK
+[+] Loading custom security modules... OK
+[+] OSINT Reconnaissance Framework... ONLINE
+[+] System initialized as: WASIF ALI (CSO @ STARTIX)
 
-🐧 Primary OS: Kali Linux
+Role        : Chief Security Officer @ STARTIX
+Focus       : Web Exploitation, Red Teaming, OSINT & Automation
+Primary_OS  : Kali Linux / Custom Environment
+Specialty   : Adversary Simulation & Custom Tooling
+Status      : Hunting Vulnerabilities
 
-🛠️ Building terminal-based automation tools in Python
-
-🏆 Active CTF player & Binary Analysis enthusiast
-
-🧰 Tech Stack
-🚀 Core Focus Areas
-Offensive Security & Web Exploitation
-
-OSINT Frameworks & Target Intelligence
-
-Adversary Simulation & Red Teaming
-
-Python Security Tool Automation
-
-Traffic & Network Analysis
-
-🚩 Terminal Zone
-root@w4sif404:~# whoami
-Wasif Ali | Chief Security Officer @ STARTIX
-
-root@w4sif404:~# ls
-Web Security | Red Teaming | OSINT | Python Tools | CTFs
+root@w4sif404:~# cat /etc/mission.txt
+"Hardening digital infrastructure through offensive mindset."
 
 root@w4sif404:~# status
-Engineering offensive tools and hardening digital infrastructures...
+[*] Active in CTF Competitions
+[*] Building security tools & OSINT intelligence platforms
