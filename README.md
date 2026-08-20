@@ -37,6 +37,12 @@
 
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&duration=1200&pause=200&color=00FF00&background=000000FF&center=true&vCenter=true&width=1000&height=40&lines=01001000+01100001+01100011+01101011+01000101+01100100;%3E+CONNECTION+ESTABLISHED+%3A%3A+192.168.1.%2A+%3A%3A+PORT+443+%2F+OPEN;%3E+BYPASSING+FIREWALL+...+%5B%23%23%23%23%23%23%23%23%23%23%5D+100%25" alt="matrix-intro" />
+
+</div>
+
+<div align="center">
+
 ### `[ 0x00 // BOOT SEQUENCE ]`
 
 </div>
@@ -150,36 +156,27 @@ operator:
 
 ### `[ 0x05 // LIVE TERMINAL ]`
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2200&pause=500&color=00FF00&background=000000&center=true&vCenter=true&width=800&height=28&lines=%E2%94%8C%E2%94%80%E2%94%80(w4sif404%EF%B8%BFkali)-%5B~%2Foperations%5D" alt="terminal" /><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=1800&pause=300&color=FF0000&background=000000&center=true&vCenter=true&width=800&height=28&lines=%E2%94%94%E2%94%80%24+whoami" alt="terminal" /><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2500&pause=600&color=FFFFFF&background=000000&center=true&vCenter=true&width=800&height=26&lines=Wasif+Ali+%3A%3A+Cybersecurity+Student+%26+Ethical+Hacker" alt="terminal" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=1800&pause=300&color=FF0000&background=000000&center=true&vCenter=true&width=800&height=28&lines=%E2%94%94%E2%94%80%24+cat+status.log" alt="terminal" /><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=2400&pause=1200&color=00FF00&background=000000&center=true&vCenter=true&width=800&height=100&lines=%5B*%5D+Learning+offensive+security+fundamentals;%5B*%5D+Building+custom+recon+%26+OSINT+tooling;%5B*%5D+Actively+grinding+TryHackMe+%2F+HTB+rooms;%5B*%5D+Next+objective%3A+OSCP+prep" alt="terminal" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=1800&pause=300&color=FF0000&background=000000&center=true&vCenter=true&width=800&height=28&lines=%E2%94%94%E2%94%80%24+echo+%24MISSION" alt="terminal" /><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2200&pause=1000&color=00FFFF&background=000000&center=true&vCenter=true&width=800&height=28&lines=%22Access.+Analyze.+Adapt.%22" alt="terminal" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=1500&pause=100&color=00FF00&background=000000&center=true&vCenter=true&width=200&height=28&lines=%E2%96%88" alt="cursor" />
+
 </div>
 
-```bash
-┌──(w4sif404㉿kali)-[~/operations]
-└─$ whoami
-Wasif Ali :: Cybersecurity Student & Ethical Hacker
-
-┌──(w4sif404㉿kali)-[~/operations]
-└─$ ls -la
-drwxr-xr-x  OSINT/
-drwxr-xr-x  WebSecurity/
-drwxr-xr-x  RedTeam/
-drwxr-xr-x  CTFs/
-drwxr-xr-x  Linux/
-drwxr-xr-x  Recon/
-
-┌──(w4sif404㉿kali)-[~/operations]
-└─$ cat status.log
-[*] Learning offensive security fundamentals
-[*] Building custom recon & OSINT tooling
-[*] Actively grinding TryHackMe / HTB rooms
-[*] Next objective: OSCP prep
-
-┌──(w4sif404㉿kali)-[~/operations]
-└─$ echo $MISSION
-"Access. Analyze. Adapt."
-
-┌──(w4sif404㉿kali)-[~/operations]
-└─$ _
-```
+> 💡 The block above is a **live animated terminal** — it types itself out in real time, just like a real red-team session recording.
 
 ---
 
